@@ -6,17 +6,22 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a Postdoctoral Researcher in the Department of Medical & Molecular Genetics at the Indiana University School of Medicine. My research focuses on computational biology and bioinformatics, with a strong emphasis on cancer biomarker discovery, gene selection, and the development of novel optimization-based machine learning methods. My work contributes to understanding tumorigenesis and metastasis by leveraging gene expression profiles, protein–protein interaction networks, and high-dimensional biomedical datasets.
+I am a postdoctoral fellow in the Department of Pediatrics at Indiana University School of Medicine. From November 2022 to March 2026, I was a postdoctoral fellow in the Department of Medical and Molecular Genetics at the same institution.
 
-I received my Ph.D. in Computer Science and Engineering from Yildiz Technical University in 2017, with a thesis focused on the meta-analysis of microRNAs and gene selection using machine learning techniques. I also hold an M.S. in Software Engineering from Qazvin Islamic Azad University, where I studied algorithmic applications in graph theory, and a B.S. in Computer Engineering.
+My current research includes spatial transcriptomics in kidney disease, spatial metabolomics of bladder and kidney stones, and protein biomarker selection for kidney function. My earlier work focused on bioinformatics, cancer biomarker discovery, gene selection, and machine-learning methods using gene-expression data and protein–protein interaction networks.
+
+I earned my Ph.D. in Computer Engineering from Yildiz Technical University in 2017. My doctoral research focused on microRNA meta-analysis and gene selection using machine learning. I also hold M.S. and B.S. degrees from Islamic Azad University.
 
 ### Research Interests
 
-- Bioinformatics algorithms and cancer genomics  
-- Feature selection and classification in high-dimensional biological data  
-- Metaheuristic and swarm intelligence optimization methods  
-- Biomedical image analysis and enhancement  
-- Development of R packages for gene selection and analysis (e.g., DiCE, BHOA, PILC-BSCSO)
+- Bioinformatics and computational biology
+- Machine learning, deep learning, and artificial intelligence for biomedical data
+- Gene-expression analysis and cancer genomics
+- Feature selection, classification, and biomarker discovery in high-dimensional biological data
+- Metaheuristic and swarm intelligence optimization
+- Spatial omics, including spatial transcriptomics and metabolomics
+- Biomedical image analysis and enhancement
+- Development of R packages and tools for gene selection and biological data analysis, including DiCE, BHOA, and PILC-BSCSO
 
 I have published extensively in high-impact journals such as *Nucleic Acids Research*, *Briefings in Bioinformatics*, *Expert Systems with Applications*, and *International Journal of Molecular Sciences*. I also serve on editorial boards and review for numerous scientific journals in bioinformatics and artificial intelligence.
 
