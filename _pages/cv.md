@@ -17,31 +17,27 @@ Education
 
 Work experience
 ======
-* Postdoctoral Researcher, Department of Medical & Molecular Genetics, Indiana University School of Medicine, 2022–Present  
-* Assistant Professor, Istanbul Aydın University, Department of Software Engineering, 2018–2024  
+* Postdoctoral Fellow, Department of Pediatrics, Indiana University School of Medicine, April 2026–Present
+* Postdoctoral Fellow, Department of Medical & Molecular Genetics, Indiana University School of Medicine, November 2022–March 2026  
+* Assistant Professor, Istanbul Aydın University, Department of Software Engineering, August 2018 – March 2022  
 
 Skills
 ======
-* Bioinformatics  
-* Machine Learning and Metaheuristic Algorithms  
-* Optimization Methods  
-* Programming: R, MATLAB, C, C++, Python  
+* Bioinformatics and computational biology
+* Gene expression and RNA-seq analysis
+* Spatial transcriptomics and cell–cell communication analysis
+* Biomarker and feature selection
+* Pathway and network analysis
+* Machine learning and metaheuristic optimization
+* Spatial metabolomics and mass spectrometry imaging (MSI) data analysis
+* Programming: R, Python, MATLAB, C, and C++
+* R packages: Seurat, CellChat, Cardinal, dplyr, ggplot2, Giotto, and SPIAT
 
 Publications
 ======
-<ul>{% for post in site.publications reversed %}
+<ul>{% for post in site. publications reversed %}
   {% include archive-single-cv.html %}
 {% endfor %}</ul>
-
-Invited Talks
-=============
-<ul>
-  <li>12th Edition of International Conference on Neurology and Brain Disorders, Orlando, FL, USA, Oct 20–22, 2025 (Invited)</li>
-  <li>5th Global Summit on Artificial Intelligence (5th GSAI 2025), Virtual Conference, Oct 09–10, 2025 (Invited)</li>
-  <li>International Meet on Neuroscience and Brain Disorders (NEUROMEET2025), Chicago, USA, Dec 04–05, 2025 (Invited)</li>
-  <li>15th Annual World Congress of Neurotalk (NT), Stockholm, Sweden, June 18–20, 2025 (Invited)</li>
-  <!-- Add more invited talks here -->
-</ul>
 
 Teaching
 ======
@@ -53,7 +49,7 @@ Teaching
 * SEN 263/232 – Database Management System (MS SQL/PLSQL), Istanbul Aydın University  
 * SEN 225 – Data Structures and Algorithms, Istanbul Aydın University  
 * SEN 424 – Genetic Algorithm, Istanbul Aydın University  
-* SEN 312 – Operation Research, Istanbul Aydın University  
+* SEN 312 – Operations Research, Istanbul Aydın University  
 * SEN 521 – Optimization Methods, Istanbul Aydın University  
 
 
